@@ -5,6 +5,44 @@
   },
   "releases": [
     {
+      "version": "1.0.9",
+      "build": 10,
+      "channel": "production",
+      "date": "2026-11-29",
+      "force": false,
+      "notes": {
+        "es": [
+          "Tu inicio ahora muestra la tasa del día de tu mercado: 1 USDT ≈ X GYD. Si aún no hay tasa publicada, verás 'Tasa no publicada'.",
+          "Mayor seguridad en envíos: antes de firmar, la app comprueba que tu wallet tenga BNB suficiente para la comisión y el monto que envías. Si falta saldo o no se puede leer, el envío se bloquea con un mensaje claro.",
+          "Si el negocio cancela una orden, recibirás una notificación de la cancelación."
+        ],
+        "en": [
+          "Your home now shows your market's rate for the day: 1 USDT ≈ X GYD. If no rate is published yet, you'll see 'Rate not published'.",
+          "Safer sends: before signing, the app checks that your wallet has enough BNB for the fee and the amount you are sending. If the balance is short or cannot be read, the send is blocked with a clear message.",
+          "If the business cancels an order, you'll receive a cancellation notification."
+        ],
+        "pt": [
+          "A tela inicial agora mostra a taxa do dia do seu mercado: 1 USDT ≈ X GYD. Se ainda não houver taxa publicada, você verá 'Taxa não publicada'.",
+          "Envios mais seguros: antes de assinar, o app verifica se sua carteira tem BNB suficiente para a taxa e o valor enviado. Se faltar saldo ou não for possível ler, o envio é bloqueado com uma mensagem clara.",
+          "Se o negócio cancelar uma ordem, você receberá uma notificação de cancelamento."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.9/atlas-agent-1.0.9-arm64-v8a.apk",
+            "sha256": "1e4ca5cb9bedb71c69d45b3872567ff3132ae259e6058ab421a8b6a628ee345a",
+            "size": 62579300
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.9/atlas-agent-1.0.9-armeabi-v7a.apk",
+            "sha256": "9c351a43c92f6c74b8e7b144021e4ef227ea39834b333ae867c41ed484a129bb",
+            "size": 58072284
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.8",
       "build": 9,
       "channel": "production",

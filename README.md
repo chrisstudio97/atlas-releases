@@ -35,6 +35,13 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.9 · 2026-11-29
+- Tu inicio ahora muestra la tasa del día de tu mercado: 1 USDT ≈ X GYD. Si aún no hay tasa publicada, verás 'Tasa no publicada'.
+- Mayor seguridad en envíos: antes de firmar, la app comprueba que tu wallet tenga BNB suficiente para la comisión y el monto que envías. Si falta saldo o no se puede leer, el envío se bloquea con un mensaje claro.
+- Si el negocio cancela una orden, recibirás una notificación de la cancelación.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.9)
+
 ### v1.0.8 · 2026-11-23
 - Corregido un error crítico de importes: al usar MAX o enviar más de 9.22 USDT/BNB, la app podía firmar 9.223372036854775807 en vez del monto real. Ahora la conversión es exacta.
 - El envío muestra la dirección completa y bloquea direcciones parecidas a contactos, a tu wallet o a la wallet de Atlas (address poisoning).
