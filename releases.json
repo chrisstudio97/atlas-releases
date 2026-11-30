@@ -5,6 +5,44 @@
   },
   "releases": [
     {
+      "version": "1.0.10",
+      "build": 11,
+      "channel": "production",
+      "date": "2026-11-30",
+      "force": false,
+      "notes": {
+        "es": [
+          "La tasa del día ahora aparece como una etiqueta compacta junto a USDT/CUP, solo con el valor (por ejemplo 950), sin repetir la moneda.",
+          "La etiqueta muestra una flecha verde hacia arriba o roja hacia abajo cuando la tasa subió o bajó respecto a la publicación anterior.",
+          "Si todavía no hay una tasa anterior, se muestra solo el valor; si no hay tasa publicada hoy, la etiqueta se oculta."
+        ],
+        "en": [
+          "The daily rate now appears as a compact label next to USDT/CUP, showing only the value (for example 950) without repeating the currency.",
+          "The label shows a green up arrow or a red down arrow when the rate rose or fell compared to the previous publication.",
+          "If there is no previous rate yet, only the value is shown; if no rate is published today, the label is hidden."
+        ],
+        "pt": [
+          "A taxa do dia agora aparece como uma etiqueta compacta ao lado de USDT/CUP, mostrando apenas o valor (por exemplo 950), sem repetir a moeda.",
+          "A etiqueta mostra uma seta verde para cima ou vermelha para baixo quando a taxa subiu ou caiu em relação à publicação anterior.",
+          "Se ainda não houver uma taxa anterior, apenas o valor é exibido; se não houver taxa publicada hoje, a etiqueta fica oculta."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.10/atlas-agent-1.0.10-arm64-v8a.apk",
+            "sha256": "2aacf4543160cd6ab9e87804048d320dbd19faf489d2d067fa7d7087cf35834b",
+            "size": 62580052
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.10/atlas-agent-1.0.10-armeabi-v7a.apk",
+            "sha256": "18d777bff7b707e2e72380071191a339950e6eb7dd6408b42b684fe95550026c",
+            "size": 58073032
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.9",
       "build": 10,
       "channel": "production",

@@ -35,6 +35,13 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.10 · 2026-11-30
+- La tasa del día ahora aparece como una etiqueta compacta junto a USDT/CUP, solo con el valor (por ejemplo 950), sin repetir la moneda.
+- La etiqueta muestra una flecha verde hacia arriba o roja hacia abajo cuando la tasa subió o bajó respecto a la publicación anterior.
+- Si todavía no hay una tasa anterior, se muestra solo el valor; si no hay tasa publicada hoy, la etiqueta se oculta.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.10)
+
 ### v1.0.9 · 2026-11-29
 - Tu inicio ahora muestra la tasa del día de tu mercado: 1 USDT ≈ X GYD. Si aún no hay tasa publicada, verás 'Tasa no publicada'.
 - Mayor seguridad en envíos: antes de firmar, la app comprueba que tu wallet tenga BNB suficiente para la comisión y el monto que envías. Si falta saldo o no se puede leer, el envío se bloquea con un mensaje claro.
