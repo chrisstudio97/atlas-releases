@@ -35,6 +35,13 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.11 · 2026-11-30
+- Actualización de mantenimiento: mejoras internas de estabilidad y rendimiento, sin cambios en el flujo de trabajo del agente.
+- Se mantiene la etiqueta compacta con la tasa del día y su flecha de subida o bajada junto a USDT/CUP.
+- Correcciones internas de compatibilidad con el backend de producción.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.11)
+
 ### v1.0.10 · 2026-11-30
 - La tasa del día ahora aparece como una etiqueta compacta junto a USDT/CUP, solo con el valor (por ejemplo 950), sin repetir la moneda.
 - La etiqueta muestra una flecha verde hacia arriba o roja hacia abajo cuando la tasa subió o bajó respecto a la publicación anterior.

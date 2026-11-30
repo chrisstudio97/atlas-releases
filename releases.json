@@ -5,6 +5,44 @@
   },
   "releases": [
     {
+      "version": "1.0.11",
+      "build": 12,
+      "channel": "production",
+      "date": "2026-11-30",
+      "force": false,
+      "notes": {
+        "es": [
+          "Actualización de mantenimiento: mejoras internas de estabilidad y rendimiento, sin cambios en el flujo de trabajo del agente.",
+          "Se mantiene la etiqueta compacta con la tasa del día y su flecha de subida o bajada junto a USDT/CUP.",
+          "Correcciones internas de compatibilidad con el backend de producción."
+        ],
+        "en": [
+          "Maintenance update: internal stability and performance improvements, with no changes to the agent workflow.",
+          "The compact daily rate label with its up or down arrow next to USDT/CUP is unchanged.",
+          "Internal compatibility fixes for the production backend."
+        ],
+        "pt": [
+          "Atualização de manutenção: melhorias internas de estabilidade e desempenho, sem mudanças no fluxo de trabalho do agente.",
+          "A etiqueta compacta com a taxa do dia e sua seta de subida ou descida ao lado de USDT/CUP é mantida.",
+          "Correções internas de compatibilidade com o backend de produção."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.11/atlas-agent-1.0.11-arm64-v8a.apk",
+            "sha256": "04130640579dc5909fe1f68b92280e1c00503248f74b2dc2e016f29af2e3f80c",
+            "size": 62580644
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.11/atlas-agent-1.0.11-armeabi-v7a.apk",
+            "sha256": "7359b13fdf2f76518a644cf71c842cc01087c8b7af6060775fbec478a946e2dd",
+            "size": 58073624
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.10",
       "build": 11,
       "channel": "production",
