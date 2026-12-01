@@ -35,6 +35,13 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.12 · 2026-12-01
+- Nuevo switch 'Recibí cambio' en la contabilidad del proof of work: si el beneficiario te devolvió cambio, actívalo y podrás contar el efectivo completo aunque supere el monto a entregar.
+- Al activarlo aparece el campo 'Cambio recibido (CUP)' y la fila 'Neto entregado'. La contabilidad cuadra en verde cuando el neto coincide con el monto a entregar.
+- El recibo y las notas de la entrega guardan el total contado junto con una línea de cambio recibido. Sin cambio, todo funciona igual que antes.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.12)
+
 ### v1.0.11 · 2026-11-30
 - Actualización de mantenimiento: mejoras internas de estabilidad y rendimiento, sin cambios en el flujo de trabajo del agente.
 - Se mantiene la etiqueta compacta con la tasa del día y su flecha de subida o bajada junto a USDT/CUP.

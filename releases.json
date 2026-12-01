@@ -5,6 +5,44 @@
   },
   "releases": [
     {
+      "version": "1.0.12",
+      "build": 13,
+      "channel": "production",
+      "date": "2026-12-01",
+      "force": false,
+      "notes": {
+        "es": [
+          "Nuevo switch 'Recibí cambio' en la contabilidad del proof of work: si el beneficiario te devolvió cambio, actívalo y podrás contar el efectivo completo aunque supere el monto a entregar.",
+          "Al activarlo aparece el campo 'Cambio recibido (CUP)' y la fila 'Neto entregado'. La contabilidad cuadra en verde cuando el neto coincide con el monto a entregar.",
+          "El recibo y las notas de la entrega guardan el total contado junto con una línea de cambio recibido. Sin cambio, todo funciona igual que antes."
+        ],
+        "en": [
+          "New 'I received change' switch in the proof-of-work accounting: if the beneficiary handed change back, turn it on and you can count all the cash even above the delivery amount.",
+          "When enabled, the 'Change received (CUP)' field and the 'Net delivered' row appear. The accounting turns green when the net matches the delivery amount.",
+          "The receipt and delivery notes keep the counted total together with a change-received line. With no change, everything works as before."
+        ],
+        "pt": [
+          "Novo switch 'Recebi troco' na contabilidade do proof of work: se o beneficiário devolveu troco, ative-o e poderá contar todo o dinheiro mesmo acima do valor a entregar.",
+          "Ao ativá-lo aparecem o campo 'Troco recebido (CUP)' e a linha 'Líquido entregue'. A contabilidade fica verde quando o líquido coincide com o valor a entregar.",
+          "O recibo e as notas da entrega guardam o total contado junto com uma linha de troco recebido. Sem troco, tudo funciona como antes."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.12/atlas-agent-1.0.12-arm64-v8a.apk",
+            "sha256": "0382f48b3af8d7b1006d559f88e5ba8e02d36781e92a02b352e83d89b9a036f0",
+            "size": 62581096
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.12/atlas-agent-1.0.12-armeabi-v7a.apk",
+            "sha256": "83f21ee8aefdda0219450944678c7d5996ede696ab437ede6ef3239f2b58f209",
+            "size": 58074076
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.11",
       "build": 12,
       "channel": "production",
