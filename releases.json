@@ -5,6 +5,44 @@
   },
   "releases": [
     {
+      "version": "1.0.13",
+      "build": 14,
+      "channel": "production",
+      "date": "2026-12-02",
+      "force": false,
+      "notes": {
+        "es": [
+          "Nuevo tema oscuro de la app con la paleta Tinta medianoche: fondos azul marino profundo, superficies elevadas y texto azul claro para una lectura más nítida.",
+          "Se mantienen los colores semánticos de éxito y error, y el tema claro no cambia.",
+          "Incluye mejoras internas de estabilidad y compatibilidad con el backend de producción."
+        ],
+        "en": [
+          "New dark theme for the app using the Midnight Ink palette: deep navy backgrounds, elevated surfaces and light blue text for clearer reading.",
+          "Success and error semantic colors are preserved, and the light theme is unchanged.",
+          "Includes internal stability and production backend compatibility improvements."
+        ],
+        "pt": [
+          "Novo tema escuro do app com a paleta Tinta da Meia-Noite: fundos azul-marinho profundo, superfícies elevadas e texto azul-claro para uma leitura mais nítida.",
+          "As cores semânticas de sucesso e erro são mantidas, e o tema claro não muda.",
+          "Inclui melhorias internas de estabilidade e compatibilidade com o backend de produção."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.13/atlas-agent-1.0.13-arm64-v8a.apk",
+            "sha256": "375526094d766e2cd18f18ff1d76271b6ec0064317ef907e0c9e7502f3c6d986",
+            "size": 62581836
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.13/atlas-agent-1.0.13-armeabi-v7a.apk",
+            "sha256": "fa6e875b2766a2af0f4c226ba95a3df719fc2bf87527867e7f6bda99819da003",
+            "size": 58074816
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.12",
       "build": 13,
       "channel": "production",

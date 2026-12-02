@@ -35,6 +35,13 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.13 · 2026-12-02
+- Nuevo tema oscuro de la app con la paleta Tinta medianoche: fondos azul marino profundo, superficies elevadas y texto azul claro para una lectura más nítida.
+- Se mantienen los colores semánticos de éxito y error, y el tema claro no cambia.
+- Incluye mejoras internas de estabilidad y compatibilidad con el backend de producción.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.13)
+
 ### v1.0.12 · 2026-12-01
 - Nuevo switch 'Recibí cambio' en la contabilidad del proof of work: si el beneficiario te devolvió cambio, actívalo y podrás contar el efectivo completo aunque supere el monto a entregar.
 - Al activarlo aparece el campo 'Cambio recibido (CUP)' y la fila 'Neto entregado'. La contabilidad cuadra en verde cuando el neto coincide con el monto a entregar.
