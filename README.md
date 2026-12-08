@@ -35,6 +35,15 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.14 · 2026-12-08
+- Recogida en oficina: cuando el negocio la activa, la orden indica que el beneficiario recoge en tu agencia, con la dirección registrada en tu perfil.
+- Ya puedes guardar la dirección de tu agencia desde Mi información → Agencia.
+- Las fotos de la prueba de trabajo y los documentos KYC se pueden ajustar en horizontal o vertical. Las imágenes horizontales ya no se recortan y se ven completas.
+- Corregido el contraste de las etiquetas seleccionadas en el tema oscuro.
+- Incluye mejoras internas de estabilidad y rendimiento.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.14)
+
 ### v1.0.13 · 2026-12-02
 - Nuevo tema oscuro de la app con la paleta Tinta medianoche: fondos azul marino profundo, superficies elevadas y texto azul claro para una lectura más nítida.
 - Se mantienen los colores semánticos de éxito y error, y el tema claro no cambia.

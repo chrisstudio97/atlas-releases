@@ -5,6 +5,50 @@
   },
   "releases": [
     {
+      "version": "1.0.14",
+      "build": 15,
+      "channel": "production",
+      "date": "2026-12-08",
+      "force": false,
+      "notes": {
+        "es": [
+          "Recogida en oficina: cuando el negocio la activa, la orden indica que el beneficiario recoge en tu agencia, con la dirección registrada en tu perfil.",
+          "Ya puedes guardar la dirección de tu agencia desde Mi información → Agencia.",
+          "Las fotos de la prueba de trabajo y los documentos KYC se pueden ajustar en horizontal o vertical. Las imágenes horizontales ya no se recortan y se ven completas.",
+          "Corregido el contraste de las etiquetas seleccionadas en el tema oscuro.",
+          "Incluye mejoras internas de estabilidad y rendimiento."
+        ],
+        "en": [
+          "Office pickup: when the business enables it, the order shows that the beneficiary collects at your agency, including the address saved in your profile.",
+          "You can now save your agency address from My information → Agency.",
+          "Proof-of-work photos and KYC documents can be adjusted horizontally or vertically. Landscape images are no longer cropped and are shown in full.",
+          "Fixed the contrast of selected chips in the dark theme.",
+          "Includes internal stability and performance improvements."
+        ],
+        "pt": [
+          "Recolha no escritório: quando o negócio a ativa, a ordem indica que o beneficiário levanta na sua agência, com o endereço registado no seu perfil.",
+          "Já pode guardar o endereço da sua agência em As minhas informações → Agência.",
+          "As fotos da prova de trabalho e os documentos KYC podem ser ajustados na horizontal ou vertical. As imagens horizontais já não são cortadas e aparecem completas.",
+          "Corrigido o contraste das etiquetas selecionadas no tema escuro.",
+          "Inclui melhorias internas de estabilidade e desempenho."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.14/atlas-agent-1.0.14-arm64-v8a.apk",
+            "sha256": "8524be68890cef81b68805b15f85c10dcca7c3816302ba646daff5a2dd3fd133",
+            "size": 62582416
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.14/atlas-agent-1.0.14-armeabi-v7a.apk",
+            "sha256": "4425ac4d60e0ac4f70bc6421dcf413ae7b25cac230653b918db117cdfc0ea505",
+            "size": 58108164
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.13",
       "build": 14,
       "channel": "production",
