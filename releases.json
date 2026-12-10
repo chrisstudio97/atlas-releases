@@ -5,6 +5,50 @@
   },
   "releases": [
     {
+      "version": "1.0.15",
+      "build": 16,
+      "channel": "production",
+      "date": "2026-12-09",
+      "force": false,
+      "notes": {
+        "es": [
+          "Nueva calculadora de precio en Ajustes → Herramientas, igual que la página /precio: elige GYD o CUP, consulta el precio del día y calcula el cambio inverso.",
+          "Desde la calculadora puedes copiar el precio, compartirlo o enviarlo por WhatsApp con un mensaje listo para tu cliente.",
+          "Prueba de trabajo: ahora puedes seleccionar varias fotos de la galería de una sola vez, con un máximo de 5. Cada foto se puede ajustar antes de enviarla.",
+          "El negocio puede revisar todas las fotos de la prueba en una galería con contador y navegación entre imágenes.",
+          "Incluye mejoras internas de estabilidad y rendimiento."
+        ],
+        "en": [
+          "New price calculator in Settings → Tools, matching the /precio page: choose GYD or CUP, check today's price and calculate the inverse exchange.",
+          "From the calculator you can copy the price, share it or send it through WhatsApp with a message ready for your client.",
+          "Proof of work: you can now select several photos from the gallery at once, up to 5. Each photo can be adjusted before sending.",
+          "The business can review every proof photo in a gallery with a counter and navigation between images.",
+          "Includes internal stability and performance improvements."
+        ],
+        "pt": [
+          "Nova calculadora de preço em Ajustes → Ferramentas, igual à página /precio: escolha GYD ou CUP, consulte o preço do dia e calcule o câmbio inverso.",
+          "Na calculadora pode copiar o preço, compartilhá-lo ou enviá-lo pelo WhatsApp com uma mensagem pronta para o seu cliente.",
+          "Prova de trabalho: agora pode selecionar várias fotos da galeria de uma só vez, até 5. Cada foto pode ser ajustada antes do envio.",
+          "O negócio pode revisar todas as fotos da prova numa galeria com contador e navegação entre imagens.",
+          "Inclui melhorias internas de estabilidade e desempenho."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.15/atlas-agent-1.0.15-arm64-v8a.apk",
+            "sha256": "97191461e02a437b29099917849ca9ab2042ffd0480d6c8d5b864408d44f8cd2",
+            "size": 62583524
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.15/atlas-agent-1.0.15-armeabi-v7a.apk",
+            "sha256": "701dbfe0e08120f12007ea36b80779e72892354ec8e33bc4a33240410dd9d3e0",
+            "size": 58158424
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.14",
       "build": 15,
       "channel": "production",

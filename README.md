@@ -35,6 +35,15 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.15 · 2026-12-09
+- Nueva calculadora de precio en Ajustes → Herramientas, igual que la página /precio: elige GYD o CUP, consulta el precio del día y calcula el cambio inverso.
+- Desde la calculadora puedes copiar el precio, compartirlo o enviarlo por WhatsApp con un mensaje listo para tu cliente.
+- Prueba de trabajo: ahora puedes seleccionar varias fotos de la galería de una sola vez, con un máximo de 5. Cada foto se puede ajustar antes de enviarla.
+- El negocio puede revisar todas las fotos de la prueba en una galería con contador y navegación entre imágenes.
+- Incluye mejoras internas de estabilidad y rendimiento.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.15)
+
 ### v1.0.14 · 2026-12-08
 - Recogida en oficina: cuando el negocio la activa, la orden indica que el beneficiario recoge en tu agencia, con la dirección registrada en tu perfil.
 - Ya puedes guardar la dirección de tu agencia desde Mi información → Agencia.
