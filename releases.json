@@ -5,6 +5,44 @@
   },
   "releases": [
     {
+      "version": "1.0.16",
+      "build": 17,
+      "channel": "production",
+      "date": "2026-12-15",
+      "force": false,
+      "notes": {
+        "es": [
+          "Calculadora de precio actualizada: ahora muestra cuánto recibe en efectivo el beneficiario y cuánto USDT ganas como agente.",
+          "Tu ganancia en USDT es privada: solo se muestra en la calculadora y no se incluye en el mensaje de WhatsApp que compartes con el beneficiario.",
+          "Textos de la calculadora mejorados para mostrar claramente la entrega en efectivo al beneficiario."
+        ],
+        "en": [
+          "Updated price calculator: it now shows how much the beneficiary receives in cash and how much USDT you earn as an agent.",
+          "Your USDT earnings are private: they are only shown in the calculator and are not included in the WhatsApp message you share with the beneficiary.",
+          "Calculator wording improved to clearly show the cash delivery to the beneficiary."
+        ],
+        "pt": [
+          "Calculadora de preço atualizada: agora mostra quanto o beneficiário recebe em dinheiro e quanto USDT você ganha como agente.",
+          "O seu ganho em USDT é privado: aparece apenas na calculadora e não é incluído na mensagem de WhatsApp que compartilha com o beneficiário.",
+          "Textos da calculadora melhorados para mostrar claramente a entrega em dinheiro ao beneficiário."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.16/atlas-agent-1.0.16-arm64-v8a.apk",
+            "sha256": "c01aa818d42f0ede14e78e174983d0f480f842bf84ddb84aa28c22235aa93b8d",
+            "size": 62584252
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.16/atlas-agent-1.0.16-armeabi-v7a.apk",
+            "sha256": "074be97d953fab526d16de03ec15dd2ff9cdb7b999c03c17ac84623d5aa9f6a2",
+            "size": 58159152
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.15",
       "build": 16,
       "channel": "production",

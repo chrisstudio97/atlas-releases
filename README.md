@@ -35,6 +35,13 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.16 · 2026-12-15
+- Calculadora de precio actualizada: ahora muestra cuánto recibe en efectivo el beneficiario y cuánto USDT ganas como agente.
+- Tu ganancia en USDT es privada: solo se muestra en la calculadora y no se incluye en el mensaje de WhatsApp que compartes con el beneficiario.
+- Textos de la calculadora mejorados para mostrar claramente la entrega en efectivo al beneficiario.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.16)
+
 ### v1.0.15 · 2026-12-09
 - Nueva calculadora de precio en Ajustes → Herramientas, igual que la página /precio: elige GYD o CUP, consulta el precio del día y calcula el cambio inverso.
 - Desde la calculadora puedes copiar el precio, compartirlo o enviarlo por WhatsApp con un mensaje listo para tu cliente.
