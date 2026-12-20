@@ -5,6 +5,47 @@
   },
   "releases": [
     {
+      "version": "1.0.17",
+      "build": 18,
+      "channel": "production",
+      "date": "2026-12-20",
+      "force": false,
+      "notes": {
+        "es": [
+          "Notificaciones en cada etapa de la remesa: asignada, aceptada, en progreso, entregada, aprobada, rechazada, en disputa, cancelada y pago final.",
+          "Las notificaciones de las etapas llegan tanto con la app en segundo plano como en primer plano, con aviso del sistema y sonido.",
+          "Al confirmarse el pago final, el chat de la remesa muestra el enlace de la transacción en BscScan para abrirlo en el navegador.",
+          "Toca una notificación de la remesa para abrir directamente su chat y ver el estado actualizado."
+        ],
+        "en": [
+          "Notifications at every remittance stage: assigned, accepted, in progress, delivered, approved, rejected, disputed, cancelled and final payment.",
+          "Stage notifications arrive both with the app in the background and in the foreground, with a system alert and sound.",
+          "When the final payment is confirmed, the remittance chat shows the BscScan transaction link to open it in the browser.",
+          "Tap a remittance notification to open its chat directly and see the updated status."
+        ],
+        "pt": [
+          "Notificações em cada etapa da remessa: atribuída, aceita, em andamento, entregue, aprovada, rejeitada, em disputa, cancelada e pagamento final.",
+          "As notificações das etapas chegam com o app em segundo plano e em primeiro plano, com alerta do sistema e som.",
+          "Quando o pagamento final é confirmado, o chat da remessa mostra o link da transação no BscScan para abrir no navegador.",
+          "Toque numa notificação da remessa para abrir diretamente o chat e ver o estado atualizado."
+        ]
+      },
+      "assets": {
+        "agent": {
+          "arm64-v8a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.17/atlas-agent-1.0.17-arm64-v8a.apk",
+            "sha256": "3834e192166a2c55ed858e3ccd6a56367ed6a661d6e0bf5916ab6423e50ac1ba",
+            "size": 62584732
+          },
+          "armeabi-v7a": {
+            "url": "https://github.com/chrisstudio97/atlas-releases/releases/download/v1.0.17/atlas-agent-1.0.17-armeabi-v7a.apk",
+            "sha256": "d8b3e19ddccae6b8365ec7671f391d7ae342150d967234aaeac52ac1d7c26639",
+            "size": 58176016
+          }
+        }
+      }
+    },
+    {
       "version": "1.0.16",
       "build": 17,
       "channel": "production",

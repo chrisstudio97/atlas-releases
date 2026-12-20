@@ -35,6 +35,14 @@ Las APKs se publican como [**GitHub Releases**](../../releases).
 <!-- releases:start -->
 ## Versiones
 
+### v1.0.17 · 2026-12-20
+- Notificaciones en cada etapa de la remesa: asignada, aceptada, en progreso, entregada, aprobada, rechazada, en disputa, cancelada y pago final.
+- Las notificaciones de las etapas llegan tanto con la app en segundo plano como en primer plano, con aviso del sistema y sonido.
+- Al confirmarse el pago final, el chat de la remesa muestra el enlace de la transacción en BscScan para abrirlo en el navegador.
+- Toca una notificación de la remesa para abrir directamente su chat y ver el estado actualizado.
+
+[Descargar APK](https://github.com/chrisstudio97/atlas-releases/releases/tag/v1.0.17)
+
 ### v1.0.16 · 2026-12-15
 - Calculadora de precio actualizada: ahora muestra cuánto recibe en efectivo el beneficiario y cuánto USDT ganas como agente.
 - Tu ganancia en USDT es privada: solo se muestra en la calculadora y no se incluye en el mensaje de WhatsApp que compartes con el beneficiario.
